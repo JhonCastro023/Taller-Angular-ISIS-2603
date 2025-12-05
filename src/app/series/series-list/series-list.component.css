@@ -1,0 +1,18 @@
+/* Estilos específicos del componente series-list */
+.table {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.table th {
+  border-top: none;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+/* Estilo para el texto del promedio */
+.text-muted strong {
+  color: #495057 !important;
+  font-size: 1.1em;
+}
